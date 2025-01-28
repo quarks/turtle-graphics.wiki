@@ -1,3 +1,3 @@
 **INDEX**
-* [Introduction](Home)
-* [Installing Turtle Graphics](Home)
+* [Introduction](<Home>)
+* [Installing Turtle Graphics](<Installation>)
