@@ -1,1 +1,0 @@
-Welcomr to Turtle Graphics
