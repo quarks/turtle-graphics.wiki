@@ -1,3 +1,3 @@
 **INDEX**
-* [ABC](Home)
+* [Introduction](Home)
 * [Installing Turtle Graphics](Home)
