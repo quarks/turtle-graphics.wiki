@@ -1,2 +1,2 @@
-# Getting the library
-To link a webpage to this library the first step would be to download it. The library file you need is called `tg.min.js` and can be downloaded from the `Code` tab.  The file is located in the `dist/lib` folder, click on it to show the contents then select download/raw option.
+### Getting the library
+To link a webpage to this library the first step would be to download it. The library file you need is called `tg.min.js` and can be downloaded from the `Code` tab.  The file is located in the `dist/lib` folder, click on it to show the contents then select the 'Download raw file' option.
