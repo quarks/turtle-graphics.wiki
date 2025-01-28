@@ -1,6 +1,6 @@
 **INDEX**
 * [Introduction](Home)
-* [Installation](Installing the library)
+* [Installing the library](Installing the library)
 
 * **Creating my first sketch**
   * [Part 1](<My first sketch using canvasGUI (part 1)>)
