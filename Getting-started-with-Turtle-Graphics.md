@@ -5,7 +5,7 @@ Before starting
 * create an account at p5js Web Editor
 
 ## Working with the p5js Web Editor
-1. Open a new  sketch.
+1. Open a new sketch.
 2. In the files pane upload the library file `tg.min.js`
 3. Edit the html file so it looks like this
 ```html
@@ -72,7 +72,7 @@ function drawTGframe() {
   pop();
 }
 
-// Draw a legend stating any keyborad interactions
+// Draw a legend stating any keyboard interactions
 function drawLegend() {
   push();
   textSize(16);
@@ -102,8 +102,10 @@ This sketch simple creates a turtle and displays the turtle graphic. The graphic
 
 ![Screenshot 2025-01-30 at 11 09 13](https://github.com/user-attachments/assets/66f08a7e-b10f-428f-98ad-3a75ccfc8c18)
 
+## Alternative method.
+It is possible to save copies of sketches created from others into your web editor account. This sketch detailed above can be found [here](https://editor.p5js.org/quark-js/sketches/hGyaYug2O).
 
-##What next?
+## What next?
 The next step is to ask the turtle to perform some tasks.
 
 
