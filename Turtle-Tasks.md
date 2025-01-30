@@ -44,4 +44,4 @@ If we replace the `circle(...)` task with these three lines
 we get a more realistic shape for our balloon -
 ![Screenshot 2025-01-30 at 14 21 29](https://github.com/user-attachments/assets/d8c470d9-bb98-4413-8310-47577f53efb2)
 
-These examples and any other I create with this library can be found [here](https://editor.p5js.org/quark-js/collections/oE91nQe3H) of p5js Web Editor.
+These examples and any others I create with this library can be found [here](https://editor.p5js.org/quark-js/collections/oE91nQe3H) of p5js Web Editor.
