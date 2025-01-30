@@ -35,3 +35,13 @@ function initTurtle(t) {
 }
 ```
 
+If we replace the `circle(...)` task with these three lines
+```javascript
+      .oval(50, 80, 90, LT) // draw the main balloon edge
+      .circle(50, 180, LT) 
+      .oval(80, 50,90, LT) 
+```
+
+we get a more realistic shape for our balloon -
+![Screenshot 2025-01-30 at 14 21 29](https://github.com/user-attachments/assets/d8c470d9-bb98-4413-8310-47577f53efb2)
+
