@@ -103,7 +103,7 @@ This sketch simple creates a turtle and displays the turtle graphic. The graphic
 ![Screenshot 2025-01-30 at 11 09 13](https://github.com/user-attachments/assets/66f08a7e-b10f-428f-98ad-3a75ccfc8c18)
 
 ## Alternative method.
-It is possible to save copies of sketches created from others into your web editor account. This sketch detailed above can be found [here](https://editor.p5js.org/quark-js/sketches/hGyaYug2O).
+In WebEd it is possible to save copies of sketches created by others into your account. The starter sketch detailed above can be found [here](https://editor.p5js.org/quark-js/sketches/hGyaYug2O). Simply save a copy to your account when you want to start a new sketch to experiment with.
 
 ## What next?
 The next step is to ask the turtle to perform some tasks.
