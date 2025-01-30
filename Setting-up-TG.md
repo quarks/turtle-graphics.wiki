@@ -1,3 +1,5 @@
+There is no definitive installation procedure but I recommend that you store a copy of the library on your local machine. If you are publishing webpages on OpenProcessing, p5js Web Editor or on your own website they all need a copy of the library to be uploaded. It is much easier if it is already on your computer.
+
 ### Download the library
 The library file you need is called `tg.min.js` and is located in the `dist/lib` folder (under Code tab). 
 
