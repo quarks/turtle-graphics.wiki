@@ -8,7 +8,6 @@ To draw a graphic we simply add **_tasks_** for the turtle to perform. If you us
 ```
 
 We are going to add tasks to create a red balloon on a string, like this
-
 ![Screenshot 2025-01-30 at 12 53 29](https://github.com/user-attachments/assets/72b249b7-242d-423c-be16-7e90116ef985)
 
 ```javascript
