@@ -7,3 +7,31 @@ To draw a graphic we simply add **_tasks_** for the turtle to perform. If you us
         }
 ```
 
+We are going to add tasks to create a red balloon on a string, like this
+
+![Screenshot 2025-01-30 at 12 53 29](https://github.com/user-attachments/assets/72b249b7-242d-423c-be16-7e90116ef985)
+
+```javascript
+// Add tasks for this turtle to perform - then start it going
+function initTurtle(t) {
+  t.xy(0, 140)             // move the turtle to the bottom of the string
+      .left(90)            // turn 90 degs lleft (now facing up)
+      .pensize(2.5)        // string thickness
+      .forward(100)        // draw the string
+      .pensize(1.2)        // change line width
+      .right(90)           // turn right 90 degs
+      .pencolor('red')
+      .fillcolor('pink')   // balloon colors
+      .begin_fill()        // remember the main balloon shape
+      .circle(70, 360, LT) // draw the main balloon edge
+      .end_fill()          // fill the main ballon shape
+      .begin_fill()        // remember the balloon blow-hole
+      .right(60).forward(15)
+      .right(120).forward(15)
+      .right(120).forward(15)
+      .end_fill()          // fill the balloon blow-hole
+      .hideturtle()        // make the cursor invisible
+      .start();            // start the turtle performing the tasks
+}
+```
+
