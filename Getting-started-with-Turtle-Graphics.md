@@ -32,7 +32,7 @@ Before starting
 // Define the size of the Aapplication canvas and the turtle graphic
 const CVS_WIDTH = 340, CVS_HEIGHT = 400;
 const TG_WIDTH = 300, TG_HEIGHT = 300;
-// Define the display position that corresponds to center of the turtle graphic
+// Define the display position that corresponds to the center of the turtle graphic
 let cx = 170, cy = 170;
 // The turtle will be created in setup()
 let turtle;
@@ -98,12 +98,14 @@ function keyTyped() {
   }
 }
 ```
-This sketch simple creates a turtle and displays the turtle graphic. The graphic is blank except for the turtle cursor just sitting, waiting in the centre until we ask it to do something. If you run this program it should look like this -
+This sketch simple creates a turtle and displays the turtle graphic. The graphic is blank except for the turtle cursor just sitting in the center  waiting until we ask it to do something. If you run this program it should look like this -
 
 ![Screenshot 2025-01-30 at 11 09 13](https://github.com/user-attachments/assets/66f08a7e-b10f-428f-98ad-3a75ccfc8c18)
 
 
-##
+##What next?
+The next step is to ask the turtle to perform some tasks.
+
 
 
 
