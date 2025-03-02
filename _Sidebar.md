@@ -1,4 +1,4 @@
-**INDEX**
+# **INDEX**
 ## Turtle Graphics
 * [Home](<Home>)
 * [Setting up Turtle Graphics](<Setting up TG>)
