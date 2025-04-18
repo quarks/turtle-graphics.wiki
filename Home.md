@@ -1,4 +1,3 @@
-## Welcome to Turtle Graphics
 ## Using Turtle Graphics and Turtle Text in your own webpages? 
 To use these these in your  in your own webpage add the following code to the HTML in your webpage
 ```html
